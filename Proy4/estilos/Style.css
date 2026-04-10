@@ -1,0 +1,38 @@
+.contenedor{
+    background-color: red;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns:1fr 1fr 2fr ;
+    grid-template-rows:1fr 1fr 5fr 1fr ;
+    grid-template-areas: "tit tit tit"
+                         "menu menu menu"
+                         "carr1 carr2 carr"
+                         "pie pie pie"   ;
+}
+.tit{
+    background-color: aquamarine;
+    grid-area: tit;
+}
+.menu{
+    background-color: azure;
+    grid-area: menu;
+}
+.carr1{
+    background-color: azure;
+    grid-area: carr1;
+}
+.carr2{
+    background-color: azure;
+    grid-area: carr2;
+}
+.carr{
+    background-color: azure;
+    grid-area: carr;
+}
+.pie{
+    background-color: aquamarine;
+    grid-area: pie;
+}
+h5{
+    color: red;
+}
